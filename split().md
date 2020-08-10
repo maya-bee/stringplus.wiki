@@ -9,7 +9,7 @@ local string = require("stringplus")
 local foo = "My favorite number is 9."
 local bar = string.split(foo, " ")
 
-for str in bar do
+for _,str in pairs(bar) do
   print(str)
 end
 
@@ -25,10 +25,10 @@ local string = require("stringplus")
 local foo = "My favorite number is 9. What is yours?"
 local bar = string.split(foo, ".")
 
-for str in bar do
+for _,str in pairs(bar) do
   print(str)
 end
 
 -- My favorite number is 9
--- What is yours?
+--  What is yours?
 ```
