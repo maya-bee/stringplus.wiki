@@ -2,7 +2,7 @@
 
 Isolates the a given amount of characters in the string coming from the right.
 
-## Example.
+## Example
 
 ```lua
 local string = require("stringplus")
